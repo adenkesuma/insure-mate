@@ -1,0 +1,9 @@
+{
+  "name": "InsureMate - AI Asisten Agen AXA",
+  "short_name": "InsureMate",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1F2A44",
+  "icons": []
+}
